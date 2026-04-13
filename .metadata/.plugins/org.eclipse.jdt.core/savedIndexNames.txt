@@ -1,0 +1,9 @@
+INDEX VERSION 1.134+C:\Users\Asus\eclipse-workspace\CseDockerCompose1\.metadata\.plugins\org.eclipse.jdt.core
+1065151815.index
+2702735588.index
+612646494.index
+1216077265.index
+1306806701.index
+1606848305.index
+3592374386.index
+1865797976.index
